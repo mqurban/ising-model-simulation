@@ -21,8 +21,6 @@ This project allows you to visualize this battle between Energy (ordering) and E
 
 I have built an interactive dashboard where you can change the Temperature and Grid Size in real-time to see the phase transition happen before your eyes.
 
-![Streamlit Interface](https://streamlit.io/images/brand/streamlit-logo-secondary-colormark-darktext.png)
-
 *(Run the app locally to interact)*
 
 ### Features
@@ -88,7 +86,6 @@ This algorithm ensures the system reaches **Thermal Equilibrium** following the 
 
 ```bash
 git clone https://github.com/mqurban/ising-model-simulation.git
-cd ising-model-simulation
 ```
 
 ### 2. Install Dependencies
@@ -126,8 +123,6 @@ The Ising Model is not just about magnets. It is a universal model for:
 *   **Lattice Gas:** Particle vs Empty Space.
 *   **Neural Networks:** Hopfield Networks (Associative Memory).
 *   **Sociophysics:** Opinion Dynamics (For vs Against).
-
-By mastering this simulation, one demonstrates proficiency in **Computational Physics**, **Stochastic Methods**, and **Critical Phenomena**.
 
 ---
 
